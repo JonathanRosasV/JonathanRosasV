@@ -5,10 +5,12 @@ Economist at the Central Reserve Bank of Peru (BCRP), heading the Economic Studi
 I build reproducible data pipelines and monitoring tools for regional macroeconomic analysis, with a focus on nowcasting and alternative data (night lights, satellite imagery, text as data).
 
 **Featured work**
-- [ndre-fenologia-codigo](https://github.com/JonathanRosasV/ndre-fenologia-codigo): crop phenology monitoring with Sentinel-2 NDRE time series; replicable CLI pipeline.
-- [IndicadorCoincidente](https://github.com/JonathanRosasV/IndicadorCoincidente): high-frequency coincident indicator of departmental economic activity in Peru using VIIRS night lights.
+- [Peru-Rice-Satellite-Monitoring](https://github.com/JonathanRosasV/Peru-Rice-Satellite-Monitoring): rice calendar and area from Sentinel-2 and Sentinel-1, validated against official statistics; campaigns visible three to four months before the official data.
+- [Peru-Education-Spending-Efficiency](https://github.com/JonathanRosasV/Peru-Education-Spending-Efficiency): efficiency of public education spending across Peru's departments, 2001-2025, with bootstrapped DEA and the Malmquist index; automated data collection from MEF and ESCALE.
+- [Nighttime-Lights-Coincident-Indicator-Peru](https://github.com/JonathanRosasV/Nighttime-Lights-Coincident-Indicator-Peru): high-frequency indicator of departmental economic activity from VIIRS night lights.
+- [Crop-Phenology-NDRE-Sentinel2](https://github.com/JonathanRosasV/Crop-Phenology-NDRE-Sentinel2): crop phenology monitoring with Sentinel-2 NDRE time series; replicable CLI pipeline.
 
-**Research interests:** regional growth and nowcasting, climate shocks, migration and labor markets, logistics and trade, territorial policy evaluation.
+**Research interests:** regional growth and nowcasting, climate shocks, migration and labor markets, logistics and trade, public spending efficiency, territorial policy evaluation.
 
 **Tools:** R · Stata · Python · MATLAB · SQL · Power BI · LaTeX · Git
 
