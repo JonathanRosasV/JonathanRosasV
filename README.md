@@ -1,4 +1,4 @@
-## Jonathan Rosas
+## Percy Jonathan Rosas
 
 Economist at the Central Reserve Bank of Peru (BCRP), heading the Economic Studies team at the Iquitos branch. M.Sc. Barcelona School of Economics; M.Sc. Applied Statistics.
 
